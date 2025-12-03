@@ -3,7 +3,7 @@ body {
     font-family: Arial, sans-serif;
     background-image: url("https://www.google.com/imgres?q=bank%20of%20america%20background%20with%20people%20image%20&imgurl=https%3A%2F%2Fe-noticies.cat%2Ffilesedc%2Fuploads%2Fimage%2Fpost%2Fmontaje-de-fotos-persona-apuntando-hacia-delante-y-bank-of-america-de-fondo_1600_1067.jpg&imgrefurl=https%3A%2F%2Fe-noticies.cat%2Fen%2Feconomy%2Fverified-bank-of-america-brightens-millions-of-preferred-rewards-clients-day&docid=7PTEL8XPgBRsAM&tbnid=cIyb9LVblr3JnM&vet=12ahUKEwjz3uLdnqKRAxUNk2oFHePzGzEQM3oECCwQAA..i&w=1600&h=1067&hcb=2&itg=1&ved=2ahUKEwjz3uLdnqKRAxUNk2oFHePzGzEQM3oECCwQAA");
 }
-.backgroung
+
 /* TOP FDIC BAR */
 .fdic-bar {
     background: #f7f7f7;
@@ -76,7 +76,7 @@ body {
     grid-template-columns: 320px 1fr 1fr;
     padding: 30px;
     position: relative;
-    /* background: #fff; */
+    background: #fff;
 }
 
 .login-panel {
